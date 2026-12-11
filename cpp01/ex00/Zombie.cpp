@@ -15,5 +15,5 @@ std::string Zombie::get_name() { return _name; }
 
 void    Zombie::announce()
 {
-    std::cout << get_name() << ":  BraiiiiiiinnnzzzZ..." << std::endl;
+    std::cout << get_name() << ": BraiiiiiiinnnzzzZ..." << std::endl;
 }

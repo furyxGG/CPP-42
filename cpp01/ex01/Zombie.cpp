@@ -19,5 +19,5 @@ void    Zombie::set_name(std::string name) { _name = name; }
 
 void    Zombie::announce()
 {
-    std::cout << get_name() << ":  BraiiiiiiinnnzzzZ..." << std::endl;
+    std::cout << get_name() << ": BraiiiiiiinnnzzzZ..." << std::endl;
 }

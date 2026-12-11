@@ -19,5 +19,9 @@ int main()
         club.setType("some other type of club");
         jim.attack();
     }
+    {
+        HumanB nowea("Jim");
+        nowea.attack();
+    }
 return 0;
 }

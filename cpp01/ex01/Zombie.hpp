@@ -2,7 +2,6 @@
 # define ZOMBIE_HPP
 
 #include <string>
-#include <cstdio>
 
 class Zombie {
 private:

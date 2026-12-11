@@ -20,7 +20,7 @@ static bool set_info(Contact &contact, std::string msg, void (Contact::*func)(st
             std::cout << std::endl;
             return false;
         }
-        if (usr_inpt == "")
+        if (usr_inpt.find_first_not_of(" \t\r\n\v\f") == std::string::npos)
         {
             std::cout << "Field cannot be empty." << std::endl;
             continue;
